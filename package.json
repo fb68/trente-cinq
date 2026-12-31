@@ -1,0 +1,1 @@
+{ "name":"trente-cinq", "private":true, "type":"module", "scripts":{ "test":"node tools/assembler.mjs && node --test tests/tout.test.mjs tests/sw.test.mjs" } }
